@@ -56,7 +56,7 @@ llamaindex-sql-assistant/
 
 ```bash
 # 1. Clonar o repositório
-git clone [https://github.com/ThaylorSouza/llamaindex-sql-assistant.git](https://github.com/SEU-USUARIO/llamaindex-sql-assistant.git)
+git clone [https://github.com/ThaylorSouza/llamaindex-sql-assistant.git]
 cd llamaindex-sql-assistant
 
 # 2. Criar e ativar o ambiente virtual
